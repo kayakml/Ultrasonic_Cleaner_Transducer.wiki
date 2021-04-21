@@ -6,3 +6,5 @@ By varying sg output frequncy i obsorved the transducer current . The frequency 
 * **Determining model parameters of transducer** 
 
 I used Butterworth-Van Dyke equivalent circuit. Did an ac circuit analysis and formulated the transducer current. With the help of scipy.optimize.differential algorithm i managed to find optimum parameter values of equivalent circuit. 
+
+![alt text](http://url/to/img.png)
